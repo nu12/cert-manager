@@ -32,7 +32,7 @@ gem "solid_cable"
 gem "bootsnap", require: false
 
 # Deploy this application anywhere as a Docker container [https://kamal-deploy.org]
-gem "kamal", require: false
+gem "kamal", "~> 2.12.0", require: false
 
 # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
 gem "thruster", require: false
@@ -63,16 +63,18 @@ end
 
 group :test do
   # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
-  gem "capybara"
+  # Unreleased fix for Chrome 158+ rejecting Capybara's session reset (teamcapybara/capybara#2867).
+  # Go back to the released gem once a version after 3.40.0 is out.
+  gem "capybara", github: "teamcapybara/capybara", ref: "d9ae2d5b49aa0849205a86d2ac104cc4126e42c5"
   gem "selenium-webdriver"
 end
 
 gem "yaag", ">= 0.4.0"
 
-gem "haml-rails", "~> 3.1"
+gem "haml-rails", "~> 3.1.0"
 
-gem "haml", "~> 7.5"
+gem "haml", "~> 7.5.0"
 
-gem "pundit", "~> 2.5"
+gem "pundit", "~> 2.5.0"
 
-gem "lockbox", "~> 2.2"
+gem "lockbox", "~> 2.3.0"
