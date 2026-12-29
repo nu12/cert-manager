@@ -32,7 +32,7 @@ gem "solid_cable"
 gem "bootsnap", require: false
 
 # Deploy this application anywhere as a Docker container [https://kamal-deploy.org]
-gem "kamal", require: false
+gem "kamal", "~> 2.12.0", require: false
 
 # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
 gem "thruster", require: false
@@ -71,10 +71,10 @@ end
 
 gem "yaag", ">= 0.4.0"
 
-gem "haml-rails", "~> 3.1"
+gem "haml-rails", "~> 3.1.0"
 
-gem "haml", "~> 7.5"
+gem "haml", "~> 7.5.0"
 
-gem "pundit", "~> 2.5"
+gem "pundit", "~> 2.5.0"
 
-gem "lockbox", "~> 2.3"
+gem "lockbox", "~> 2.3.0"
