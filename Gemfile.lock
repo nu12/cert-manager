@@ -94,7 +94,6 @@ GEM
       public_suffix (>= 2.0.2, < 8.0)
     ast (2.4.3)
     base64 (0.3.0)
-    bcrypt_pbkdf (1.1.2)
     bigdecimal (4.1.4)
     bindex (0.8.1)
     bootsnap (1.27.2)
@@ -112,9 +111,7 @@ GEM
     debug (1.13.3)
       irb (~> 1.17)
       reline (>= 0.3.8)
-    dotenv (3.2.0)
     drb (2.3.2)
-    ed25519 (1.4.0)
     erb (6.1.0)
     erubi (1.13.1)
     et-orbi (1.4.2)
@@ -150,17 +147,6 @@ GEM
       actionview (>= 7.0.0)
       activesupport (>= 7.0.0)
     json (3.3.2)
-    kamal (2.12.0)
-      activesupport (>= 7.0)
-      base64 (~> 0.2)
-      bcrypt_pbkdf (~> 1.0)
-      concurrent-ruby (~> 1.2)
-      dotenv (~> 3.1)
-      ed25519 (~> 1.4)
-      net-ssh (~> 7.3)
-      sshkit (>= 1.23.0, < 2.0)
-      thor (~> 1.3)
-      zeitwerk (>= 2.6.18, < 3.0)
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
     lockbox (2.3.0)
@@ -186,14 +172,8 @@ GEM
       net-protocol
     net-protocol (0.4.0)
       timeout
-    net-scp (4.2.2)
-      net-ssh (>= 2.6.5, < 9.0.0)
-    net-sftp (4.2.1)
-      net-ssh (>= 5.0.0, < 9.0.0)
     net-smtp (0.5.2)
       net-protocol
-    net-ssh (7.3.11)
-      logger
     nio4r (2.8.1)
     nokogiri (1.20.0-aarch64-linux-gnu)
       racc (~> 1.4)
@@ -211,7 +191,6 @@ GEM
       racc (~> 1.4)
     nokogiri (1.20.0-x86_64-linux-musl)
       racc (~> 1.4)
-    ostruct (0.6.3)
     parallel (2.3.1)
     parser (3.3.14.0)
       ast (~> 2.4.1)
@@ -352,13 +331,6 @@ GEM
     sqlite3 (2.12.0-x86_64-darwin)
     sqlite3 (2.12.0-x86_64-linux-gnu)
     sqlite3 (2.12.0-x86_64-linux-musl)
-    sshkit (1.25.1)
-      base64
-      logger
-      net-scp (>= 1.1.2)
-      net-sftp (>= 2.1.2)
-      net-ssh (>= 2.8.0)
-      ostruct
     stimulus-rails (1.3.4)
       railties (>= 6.0.0)
     temple (0.10.7)
@@ -417,7 +389,6 @@ DEPENDENCIES
   haml-rails (~> 3.1.0)
   importmap-rails
   jbuilder
-  kamal (~> 2.12.0)
   lockbox (~> 2.3.0)
   minitest (< 6)
   propshaft
