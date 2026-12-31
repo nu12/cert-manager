@@ -1,4 +1,4 @@
-name: Release
+name: Continuous Deployment
 on:
   push:
     tags:
@@ -9,6 +9,6 @@ permissions:
 
 jobs:
   cd:
-    name: Release
+    name: 'Continuous Deployment'
     uses: nu12/templates/.github/workflows/rails-release.v1.yml@main
     secrets: inherit
